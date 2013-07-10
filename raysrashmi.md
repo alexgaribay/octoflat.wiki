@@ -1,4 +1,4 @@
-| Blog name | Link  |
+| raysrashmi | http://raysrashmi.com/  |
 | :-------: | :-------: |
 | Alex Garibay| http://alexgaribay.com |
 | k0nsl| http://devblog.k0nsl.org |
