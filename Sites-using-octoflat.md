@@ -6,3 +6,4 @@
 |MGJOHANSEN| http://glerupjohansen.dk|
 |RandomJS| http://randomjs.github.io|
 | raysrashmi | http://raysrashmi.com/ |
+| slrls | http://iamscottrogers.com |
