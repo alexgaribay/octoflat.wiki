@@ -10,4 +10,3 @@
 | Fotis Koutoulakis | http://www.fotiskoutoulakis.com |
 | The Code Dungeon | http://tschoonj.github.io |
 | Things to think about | http://blog.pluszero.ca |
-| AnewG Blog | http://anewg.github.io |
