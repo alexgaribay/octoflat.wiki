@@ -4,7 +4,6 @@
 | k0nsl| http://devblog.k0nsl.org |
 |Quan| http://drixta.github.io| |
 |MGJOHANSEN| http://glerupjohansen.dk|
-|RandomJS| http://randomjs.github.io|
 | raysrashmi | http://raysrashmi.com/ |
 | slrls | http://iamscottrogers.com |
 | Fotis Koutoulakis | http://www.fotiskoutoulakis.com |
