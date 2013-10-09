@@ -13,3 +13,4 @@
 | William Wong | http://en.librehat.com |
 | Eye of the Squid | http://eyeofthesquid.com |
 | Blago | http://petrovs.info |
+| Greg Eng | http://gregeng.github.io |
