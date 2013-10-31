@@ -14,3 +14,4 @@
 | Eye of the Squid | http://eyeofthesquid.com |
 | Blago | http://petrovs.info |
 | Greg Eng | http://gregeng.github.io |
+| Justin Yang | http://yang2012.github.io |
