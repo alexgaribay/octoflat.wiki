@@ -17,3 +17,4 @@
 | Justin Yang | http://yang2012.github.io |
 | BrandiATMuhkuh | http://brandiatmuhkuh.github.io |
 | Benwei Zhu | http://benweizhu.github.io |
+| Ed Muñoz | http://edua.rdomunoz.com |
