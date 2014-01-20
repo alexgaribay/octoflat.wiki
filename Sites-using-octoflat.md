@@ -19,3 +19,4 @@
 | Benwei Zhu | http://benweizhu.github.io |
 | Ed Muñoz | http://edua.rdomunoz.com |
 | Vasanth Ela | http://vasanthela.github.io |
+| Loïs Postula | http://loispostula.github.io |
