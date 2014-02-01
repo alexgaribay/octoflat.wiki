@@ -22,3 +22,4 @@
 | Loïs Postula | http://loispostula.github.io |
 | Isaac Dontje Lindell | http://blog.isaacdontjelindell.com |
 | Caius Brindescu | http://caius.brindescu.com |
+| Rahil Sondhi | http://rahil.ca |
