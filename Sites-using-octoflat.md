@@ -23,3 +23,4 @@
 | Isaac Dontje Lindell | http://blog.isaacdontjelindell.com |
 | Caius Brindescu | http://caius.brindescu.com |
 | Rahil Sondhi | http://rahil.ca |
+| Mazyad Alabduljaleel | http://mazyod.github.io/ |
