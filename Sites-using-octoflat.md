@@ -24,3 +24,4 @@
 | Caius Brindescu | http://caius.brindescu.com |
 | Rahil Sondhi | http://rahil.ca |
 | Mazyad Alabduljaleel | http://mazyod.github.io/ |
+| Chronicles of Derronan | http://www.derronan.com/ |
