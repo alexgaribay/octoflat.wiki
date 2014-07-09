@@ -27,3 +27,4 @@
 | Mazyad Alabduljaleel | http://mazyod.github.io/ |
 | Chronicles of Derronan | http://www.derronan.com/ |
 | Joe Fryer | http://joefryer.github.io |
+| Julius Jung | http://juliusjung.info |
