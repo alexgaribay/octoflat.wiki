@@ -28,3 +28,4 @@
 | Chronicles of Derronan | http://www.derronan.com/ |
 | Joe Fryer | http://joefryer.github.io |
 | Julius Jung | http://juliusjung.info |
+| Vessnix | http://vessnix.github.com |
