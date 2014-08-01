@@ -3,7 +3,7 @@
 | Alex Garibay| http://alexgaribay.com |
 | k0nsl| http://devblog.k0nsl.org |
 |Quan| http://drixta.github.io| |
-|MGJOHANSEN| http://glerupjohansen.dk|
+|Write-Posh| http://write-posh.com|
 | raysrashmi | http://raysrashmi.com/ |
 | slrls | http://iamscottrogers.com |
 | Fotis Koutoulakis | http://www.fotiskoutoulakis.com |
