@@ -1,9 +1,9 @@
 | Blog name | Link |
 | :-------: | :-------: |
-| Alex Garibay| http://alexgaribay.com |
-| k0nsl| http://devblog.k0nsl.org |
-|Quan| http://drixta.github.io| |
-|Write-Posh| http://write-posh.com|
+| Alex Garibay | http://alexgaribay.com |
+| k0nsl | http://devblog.k0nsl.org |
+| Quan | http://drixta.github.io |
+| Write-Posh | http://write-posh.com |
 | raysrashmi | http://raysrashmi.com/ |
 | slrls | http://iamscottrogers.com |
 | Fotis Koutoulakis | http://www.fotiskoutoulakis.com |
@@ -31,5 +31,6 @@
 | Vessnix | http://vessnix.github.com |
 | Yelken Gonzales | http://yelken.github.io |
 | Drew Sheneman | http://blog.drewsheneman.com |
-|Wicky Andrian  | http://wicky.web.id. |
-|Tom Ordonez  | http://www.tomordonez.com/ |
+| Wicky Andrian | http://wicky.web.id. |
+| Tom Ordonez | http://www.tomordonez.com/ |
+| Flaeme's Random Stuff | http://me.flaeme.com/ |
