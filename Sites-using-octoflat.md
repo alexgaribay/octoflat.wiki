@@ -35,3 +35,4 @@
 | Wicky Andrian | http://wicky.web.id. |
 | Tom Ordonez | http://www.tomordonez.com/ |
 | Flaeme's Random Stuff | http://me.flaeme.com/ |
+| JKAD's Blog | https://jkad.github.io |
