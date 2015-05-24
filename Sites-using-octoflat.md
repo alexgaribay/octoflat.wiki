@@ -1,6 +1,7 @@
 | Blog name | Link |
 | :-------: | :-------: |
 | Alex Garibay | http://alexgaribay.com |
+| Grzegorz Poznachowski | http://blog.poznachowski.pl |
 | k0nsl | http://devblog.k0nsl.org |
 | Quan | http://drixta.github.io |
 | Write-Posh | http://write-posh.com |
