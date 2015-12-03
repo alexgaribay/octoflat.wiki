@@ -37,3 +37,4 @@
 | Tom Ordonez | http://www.tomordonez.com/ |
 | Flaeme's Random Stuff | http://me.flaeme.com/ |
 | JKAD's Blog | https://jkad.github.io |
+| Chris Arriola's Blog | https://chrisarriola.me |
